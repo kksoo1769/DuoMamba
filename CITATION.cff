@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the ACCV 2026 paper using the provisional citation below."
+message: "If you use this software, please cite the ACCV 2026 paper below."
 type: software
 repository-code: "https://github.com/kksoo1769/DuoMamba"
 title: "DuoMamba: A Vision Backbone with Duo Scan and Resolution-Aware Mixer Scheduling"
@@ -22,6 +22,11 @@ preferred-citation:
   type: conference-paper
   title: "DuoMamba: A Vision Backbone with Duo Scan and Resolution-Aware Mixer Scheduling"
   authors: *authors
-  collection-title: "Asian Conference on Computer Vision (ACCV)"
+  collection-title: "Proceedings of the Asian Conference on Computer Vision (ACCV)"
+  conference:
+    name: "Asian Conference on Computer Vision (ACCV)"
+  month: 12
   year: 2026
-  notes: "Accepted; camera-ready version in preparation."
+  start: 2181
+  end: 2197
+  url: "https://openaccess.thecvf.com/content/ACCV2026/html/Kim_DuoMamba_A_Vision_Backbone_with_Duo_Scan_and_Resolution-Aware_Mixer_ACCV_2026_paper.html"

@@ -7,7 +7,7 @@
 - ADE20K UPerNet semantic segmentation configurations.
 - Training and evaluation launchers, installation instructions, and configuration checks.
 
-Datasets are not bundled. Model-only ImageNet-1K pretrained checkpoints for Tiny, Small, and Base are available on [Hugging Face](https://huggingface.co/PangS00oo/DuoMamba); they contain no training history, optimizer state, or accuracy records. Complete Mask R-CNN and UPerNet evaluation checkpoints and original experiment logs are also available. The result tables link to each artifact; [ARTIFACTS.json](ARTIFACTS.json) records source-file mappings, sizes, and SHA-256 checksums. Reported results in the README come from the ACCV 2026 manuscript.
+Datasets are not bundled. Model-only ImageNet-1K pretrained checkpoints for Tiny, Small, and Base are available on [Hugging Face](https://huggingface.co/PangS00oo/DuoMamba); they contain no training history, optimizer state, or accuracy records. Complete Mask R-CNN and UPerNet evaluation checkpoints and original experiment logs are also available. The result tables link to each artifact; [ARTIFACTS.json](ARTIFACTS.json) records source-file mappings, sizes, and SHA-256 checksums. Reported results in the README come from the [ACCV 2026 paper](https://openaccess.thecvf.com/content/ACCV2026/html/Kim_DuoMamba_A_Vision_Backbone_with_Duo_Scan_and_Resolution-Aware_Mixer_ACCV_2026_paper.html).
 
 ## Model and training settings
 

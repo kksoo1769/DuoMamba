@@ -3,7 +3,7 @@
 # DuoMamba
 ### A Vision Backbone with Duo Scan and Resolution-Aware Mixer Scheduling
 
-**Accepted to ACCV 2026**
+**ACCV 2026**
 
 Gwangsoo Kim,
 Seungkyu Oh,
@@ -12,6 +12,8 @@ Nirmal Adhikari,
 Bimal Thapa Magar,
 Suan Lee,
 Wookey Lee
+
+[Paper](https://openaccess.thecvf.com/content/ACCV2026/papers/Kim_DuoMamba_A_Vision_Backbone_with_Duo_Scan_and_Resolution-Aware_Mixer_ACCV_2026_paper.pdf) · [Supplementary](https://openaccess.thecvf.com/content/ACCV2026/supplemental/Kim_DuoMamba_A_Vision_ACCV_2026_supplemental.pdf) · [CVF Open Access](https://openaccess.thecvf.com/content/ACCV2026/html/Kim_DuoMamba_A_Vision_Backbone_with_Duo_Scan_and_Resolution-Aware_Mixer_ACCV_2026_paper.html)
 
 [Installation](docs/INSTALL.md) · [Classification](classification/README.md) · [Detection](detection/README.md) · [Segmentation](segmentation/README.md) · [Citation](#citation)
 
@@ -25,9 +27,9 @@ Official implementation of **DuoMamba**, a hierarchical vision backbone combinin
 ## Release status
 
 - **September 21, 2026:** accepted to ACCV 2026.
-- The camera-ready manuscript is in preparation. There is no public arXiv or proceedings link yet.
+- The [paper](https://openaccess.thecvf.com/content/ACCV2026/papers/Kim_DuoMamba_A_Vision_Backbone_with_Duo_Scan_and_Resolution-Aware_Mixer_ACCV_2026_paper.pdf) and [supplementary material](https://openaccess.thecvf.com/content/ACCV2026/supplemental/Kim_DuoMamba_A_Vision_ACCV_2026_supplemental.pdf) are available on [CVF Open Access](https://openaccess.thecvf.com/content/ACCV2026/html/Kim_DuoMamba_A_Vision_Backbone_with_Duo_Scan_and_Resolution-Aware_Mixer_ACCV_2026_paper.html) (Proceedings of ACCV 2026, pp. 2181–2197).
 - Training and evaluation code and Tiny/Small/Base configurations are included. ImageNet-1K pretrained weights, COCO Mask R-CNN and ADE20K UPerNet checkpoints, and original experiment logs are hosted on [Hugging Face](https://huggingface.co/PangS00oo/DuoMamba).
-- Reported results below are from the ACCV manuscript. They have not been remeasured during this repository cleanup.
+- Reported results below are from the ACCV 2026 paper. They have not been remeasured during this repository cleanup.
 
 ## Getting started
 
@@ -101,15 +103,16 @@ UPerNet, 512 × 512 training crops, 160k iterations, total batch size 16. SS/MS 
 
 ## Citation
 
-The entry below is provisional while the camera-ready version is being prepared. Proceedings pages and DOI will be added when available.
+If you find DuoMamba useful, please cite the ACCV 2026 paper:
 
 ```bibtex
 @inproceedings{kim2026duomamba,
   title     = {DuoMamba: A Vision Backbone with Duo Scan and Resolution-Aware Mixer Scheduling},
   author    = {Kim, Gwangsoo and Oh, Seungkyu and Kim, Dohhoon and Adhikari, Nirmal and Thapa Magar, Bimal and Lee, Suan and Lee, Wookey},
-  booktitle = {Asian Conference on Computer Vision (ACCV)},
+  booktitle = {Proceedings of the Asian Conference on Computer Vision (ACCV)},
+  month     = {December},
   year      = {2026},
-  note      = {Accepted; camera-ready version in preparation}
+  pages     = {2181--2197}
 }
 ```
 
